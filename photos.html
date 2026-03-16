@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yadi Car — Galerie photos de nos véhicules de location en Algérie.">
+  <title>Nos Photos — Yadi Car</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="docs/pictures/Logo.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="docs/pictures/Logo.png" alt="Yadi Car Logo">
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="presentation.html">Présentation</a></li>
+        <li><a href="voitures.html">Voitures</a></li>
+        <li><a href="photos.html" class="active">Nos Photos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="https://wa.me/213661287511" target="_blank" class="nav-reserve">Réservation</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE BANNER ===== -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Nos Photos</h1>
+    </div>
+  </section>
+
+  <!-- ===== PHOTO GALLERY ===== -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="gallery-grid">
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/2024-10-06.jpg" alt="Dacia Duster">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/unnamed.jpg" alt="Mercedes-Benz CLA">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/unnamed (1).jpg" alt="Mercedes-Benz CLA — Vue côté">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/unnamed (2).jpg" alt="Suzuki Swift">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/unnamed (3).jpg" alt="Fiat 500 — Extérieur">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/2023-09-17.jpg" alt="Fiat 500 — Rouge">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/2023-08-28.jpg" alt="Renault Clio Rouge">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/2023-08-28 (1).jpg" alt="Renault Clio — Vue côté">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/2023-04-11.jpg" alt="Renault Clio Blanc">
+        </div>
+
+        <div class="gallery-item fade-in">
+          <img src="docs/pictures/2023-02-14.jpg" alt="Kia Picanto">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button class="lightbox-close">&times;</button>
+    <img id="lightbox-img" src="" alt="Photo agrandie">
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Yadi Car</h4>
+          <p>Votre partenaire de confiance pour la location de voitures en Algérie. Un service professionnel, des véhicules de qualité et une disponibilité sans faille.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Nos Pages</h4>
+          <a href="index.html">Accueil</a>
+          <a href="presentation.html">Présentation</a>
+          <a href="voitures.html">Voitures</a>
+          <a href="photos.html">Nos Photos</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contactez-nous</h4>
+          <div class="footer-contact-item">
+            <span class="icon"><i class="fas fa-phone"></i></span>
+            <span>0661 28 75 11</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon"><i class="fas fa-map-marker-alt"></i></span>
+            <span>Tlemcen, Algérie</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon"><i class="fas fa-envelope"></i></span>
+            <span>contact@yadicar.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Yadi Car. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/213661287511" target="_blank" class="whatsapp-float" aria-label="Contacter via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
